@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Campus Network Survey Form</title>
+  <style>
+    body {
+      background-color: #f0f7ff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      background-color: #004080;
+      color: white;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    form {
+      background-color: white;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .rating {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .submit-btn {
+      background-color: #004080;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+  <h1>Takshashila University Campus Network Survey Form</h1>
+  
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="Email">Email:</label>
+    <input type="text" id="Email" name="Email" placeholder="Enter your Email ID" required>
+
+    <label for="department">Department:</label>
+    <select id="department" name="department" required>
+      <option value="">--Select Department--</option>
+      <option>Computer Science</option>
+      <option>Information Technology</option>
+      <option>Electronics</option>
+      <option>Mechanical</option>
+      <option>Civil</option>
+      <option>Other</option>
+    </select>
+
+    <label>How often do you use campus Wi-Fi?</label>
+    <input type="radio" name="usage" value="Daily"> Daily
+    <input type="radio" name="usage" value="Weekly"> Weekly
+    <input type="radio" name="usage" value="Rarely"> Rarely
+
+    <label>Rate Wi-Fi Speed:</label>
+    <div class="rating">
+      <label><input type="radio" name="speed" value="1"> 1</label>
+      <label><input type="radio" name="speed" value="2"> 2</label>
+      <label><input type="radio" name="speed" value="3"> 3</label>
+      <label><input type="radio" name="speed" value="4"> 4</label>
+      <label><input type="radio" name="speed" value="5"> 5</label>
+    </div>
+
+    <label>Which areas have poor connectivity? (Select all that apply)</label>
+    <input type="checkbox" name="areas" value="Hostel"> Hostel
+    <input type="checkbox" name="areas" value="Library"> Library
+    <input type="checkbox" name="areas" value="Labs"> Labs
+    <input type="checkbox" name="areas" value="Classrooms"> Classrooms
+    <input type="checkbox" name="areas" value="Canteen"> Canteen
+
+    <label for="suggestions">Any suggestions to improve the network?</label>
+    <textarea id="suggestions" name="suggestions" rows="4" placeholder="Your feedback..."></textarea>
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+</body>
+</html>
